@@ -7,6 +7,6 @@
   },
   "AllowedHosts": "*",
   "ConnectionStrings": {
-    "FutureGenerationConn": "Server=sql-c,;Database=FutureGeneration;Trusted_Connection=False;"
+    "FutureGenerationConn": "Server=sql-c;Database=FutureGeneration;Trusted_Connection=False;"
   }
 }
